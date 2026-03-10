@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="bn">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Red Heart</title>
+<style>
+  body { font-family: Arial, sans-serif; margin:0; padding:0; background:#f7f7f7; color:#333; }
+  header { background:#d32f2f; color:#fff; padding:30px 20px; text-align:center; }
+  header h1 { margin:0; font-size:2.5em; }
+  header p { margin:10px 0 0 0; font-size:1.2em; }
+  nav { text-align:center; background:#b71c1c; padding:10px 0; }
+  nav a { color:#fff; margin:0 15px; text-decoration:none; font-weight:bold; }
+  section { padding:60px 20px; max-width:1000px; margin:auto; }
+  .hero { background:#ffebee; padding:60px 20px; text-align:center; }
+  .hero h2 { color:#d32f2f; font-size:2em; margin-bottom:20px; }
+  .programs { display:flex; flex-wrap:wrap; gap:20px; justify-content:center; }
+  .card { background:#fff; padding:20px; border-radius:10px; box-shadow:0 4px 6px rgba(0,0,0,0.1); width:300px; text-align:center; }
+  .card h3 { color:#d32f2f; margin-bottom:15px; }
+  footer { background:#b71c1c; color:#fff; text-align:center; padding:20px; margin-top:40px; }
+  table { width:100%; border-collapse: collapse; margin-top:20px; }
+  th, td { border:1px solid #ccc; padding:8px; text-align:left; }
+  th { background:#f5f5f5; }
+  form input, form select, form button { width:100%; padding:10px; margin:10px 0; border-radius:5px; border:1px solid #ccc; }
+  form button { background:#d32f2f; color:#fff; border:none; font-weight:bold; cursor:pointer; }
+  .user-section { background:#fff; padding:20px; border-radius:10px; box-shadow:0 4px 6px rgba(0,0,0,0.1); margin-bottom:40px; }
+  h3 { color:#d32f2f; }
+</style>
+</head>
+<body>
+
+<header>
+  <h1>Red Heart</h1>
+  <p>একসাথে জীবন বাঁচাই</p>
+</header>
+
+<nav>
+  <a href="#about">আমাদের সম্পর্কে</a>
+  <a href="#programs">প্রোগ্রাম</a>
+  <a href="#blood-list">রক্তদাতার তালিকা</a>
+  <a href="#user">রেজিস্ট্রেশন / লগইন</a>
+  <a href="#contact">যোগাযোগ</a>
+</nav>
+
+<section class="hero">
+  <h2>একসাথে জীবন বাঁচাই</h2>
+  <p>আমরা অনলাইনে ব্লাড ডোনেশন এবং অসহায়দের সহায়তার জন্য কাজ করি।</p>
+</section>
+
+<section id="about">
+  <h2>আমাদের সম্পর্কে</h2>
+  <p><strong>মিশন:</strong> অসহায়দের পাশে দাঁড়ানো এবং ব্লাড ডোনেশনের মাধ্যমে জীবন বাঁচানো।</p>
+  <p><strong>ভিশন:</strong> বাংলাদেশে প্রতিটি জীবন নিরাপদ এবং সাহায্যের জন্য সহজলভ্য হবে।</p>
+  <p><strong>ইতিহাস:</strong> Red Heart ২০২৬ সালে মানবিক সাহায্য ও রক্তদানের জন্য প্রতিষ্ঠিত।</p>
+  <p><strong>Founder:</strong> <a href="https://www.facebook.com/msharifulis06" target="_blank">Facebook Profile</a></p>
+</section>
+
+<section id="programs">
+  <h2>প্রোগ্রাম</h2>
+  <div class="programs">
+    <div class="card">
+      <h3>অনলাইন ব্লাড ডোনেশন</h3>
+      <p>সকল রক্তদাতাদের অনলাইনে তালিকা রাখা হয়। রক্তদাতাদের তথ্য সহজে পাওয়া যায়।</p>
+    </div>
+    <div class="card">
+      <h3>অসহায়দের সাহায্য</h3>
+      <p>মেডিকেল সাপোর্ট, খাদ্য ও শিক্ষাসহায়তা অনলাইনে পরিচালিত হয়।</p>
+    </div>
+  </div>
+</section>
+
+<section id="blood-list">
+  <h2>রক্তদাতার তালিকা</h2>
+  <p>জেলা → উপজেলা → রক্তদাতার তালিকা (রক্ত গ্রুপ, নাম, ফোন, Availability)</p>
+  <table id="bloodTable">
+    <thead>
+      <tr>
+        <th>জেলা</th>
+        <th>উপজেলা</th>
+        <th>নাম</th>
+        <th>রক্ত গ্রুপ</th>
+        <th>ফোন</th>
+        <th>Availability</th>
+      </tr>
+    </thead>
+    <tbody>
+      <!-- AI দিয়ে বাংলাদেশ সব জেলা ও উপজেলা এবং উদাহরণ তালিকা জেনারেট করা হবে -->
+    </tbody>
+  </table>
+</section>
+
+<section id="user">
+  <h2>রেজিস্ট্রেশন / লগইন</h2>
+
+  <div class="user-section">
+    <h3>রেজিস্ট্রেশন</h3>
+    <form id="registerForm">
+      <input type="text" placeholder="নাম" required>
+      <input type="text" placeholder="ফোন" required>
+      <select required>
+        <option value="">রক্তের গ্রুপ</option>
+        <option value="A+">A+</option>
+        <option value="A-">A-</option>
+        <option value="B+">B+</option>
+        <option value="B-">B-</option>
+        <option value="AB+">AB+</option>
+        <option value="AB-">AB-</option>
+        <option value="O+">O+</option>
+        <option value="O-">O-</option>
+      </select>
+      <input type="password" placeholder="পাসওয়ার্ড" required>
+      <button type="submit">রেজিস্ট্রেশন</button>
+    </form>
+  </div>
+
+  <div class="user-section">
+    <h3>লগইন</h3>
+    <form id="loginForm">
+      <input type="text" placeholder="ফোন" required>
+      <input type="password" placeholder="পাসওয়ার্ড" required>
+      <button type="submit">লগইন</button>
+    </form>
+  </div>
+</section>
+
+<section id="contact">
+  <h2>যোগাযোগ</h2>
+  <p>ফোন: 01823144219</p>
+</section>
+
+<footer>
+  <p>© 2026 Red Heart | All Rights Reserved</p>
+</footer>
+
+<script>
+  // উদাহরণ হিসেবে লগইন/রেজিস্ট্রেশন ফাংশন (ডেমো)
+  document.getElementById('registerForm').addEventListener('submit', function(e){
+    e.preventDefault();
+    alert('রেজিস্ট্রেশন সফল হয়েছে! (ডেমো)');
+  });
+  document.getElementById('loginForm').addEventListener('submit', function(e){
+    e.preventDefault();
+    alert('লগইন সফল হয়েছে! (ডেমো)');
+  });
+
+  // AI দিয়ে জেলা/উপজেলা + রক্তদাতার উদাহরণ তালিকা
+  const bloodData = [
+    {district:"Dhaka", subdistrict:"Savar", name:"Rahim", blood:"A+", phone:"01811111111", avail:"Available"},
+    {district:"Dhaka", subdistrict:"Dhamrai", name:"Karim", blood:"O-", phone:"01822222222", avail:"Unavailable"},
+    {district:"Chittagong", subdistrict:"Patiya", name:"Jamal", blood:"B+", phone:"01833333333", avail:"Available"},
+    // আরও AI জেনারেটেড ডেটা এখানে যুক্ত করা যাবে
+  ];
+
+  const tbody = document.querySelector("#bloodTable tbody");
+  bloodData.forEach(d=>{
+    const tr = document.createElement('tr');
+    tr.innerHTML = `<td>${d.district}</td><td>${d.subdistrict}</td><td>${d.name}</td><td>${d.blood}</td><td>${d.phone}</td><td>${d.avail}</td>`;
+    tbody.appendChild(tr);
+  });
+</script>
+
+</body>
+</html>
